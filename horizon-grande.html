@@ -231,6 +231,23 @@ section{position:relative}
 .form .legal{font-size:11px;color:var(--stone);text-align:center;margin-top:13px;line-height:1.5}
 @media(max-width:860px){.eq{grid-template-columns:1fr;gap:34px}.frow{grid-template-columns:1fr}}
 
+/* Instagram */
+.insta-sec{background:var(--ivory)}
+.ig2{display:grid;grid-template-columns:1fr 420px;gap:50px;align-items:start}
+.ig2 .igcard{background:#fff;border:1px solid var(--ivory-2);border-radius:4px;overflow:hidden;box-shadow:var(--shadow)}
+.ig2 .igcard iframe{display:block;width:100%;border:0;height:515px}
+.ig2 .iglist{list-style:none;display:grid;gap:11px;margin:4px 0 26px}
+.ig2 .iglist li{display:flex;gap:11px;font-size:15.5px;color:var(--charcoal)}
+.ig2 .iglist svg{width:15px;height:15px;color:var(--gold-deep);flex:none;margin-top:5px}
+.ig2 .ighandle{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:13px;letter-spacing:.6px;color:var(--crimson)}
+.ig2 .ighandle svg{width:17px;height:17px;flex:none}
+.ig2 .ignote{font-family:var(--mono);font-size:11.5px;color:var(--stone);margin-top:18px;line-height:1.7}
+@media(max-width:860px){
+  .ig2{grid-template-columns:1fr;gap:28px}
+  .ig2 .igcard{max-width:420px;order:-1}
+  .ig2 .igcard iframe{height:calc((min(100vw,420px) - 82px) * .667 + 175px)}
+}
+
 /* Footer */
 .foot{background:var(--ink);color:rgba(255,255,255,.55);padding:56px 0 26px}
 .foot .wrap{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:30px}
@@ -468,6 +485,34 @@ section{position:relative}
   </div>
 </section>
 
+<!-- INSTAGRAM -->
+<section class="s insta-sec" id="instagram">
+  <div class="wrap">
+    <div class="s-head reveal"><div class="eyebrow">@metrichomesofficial</div><hr class="rule-gold"><h2>Watch the build on <i>Instagram</i></h2><p>The same site, filmed as it goes up. Six most recent posts, live from the account — no edit, no backlog.</p></div>
+    <div class="ig2">
+      <div class="reveal">
+        <ul class="iglist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Construction stages, dated as they're shot</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Floor-plan and layout walkthroughs</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Why Malvan and Tarkarli are changing — airport, hotels, road</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Buyers talking about their own handover</li>
+        </ul>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+          <a class="btn btn-primary" href="https://www.instagram.com/metrichomesofficial/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" style="width:15px;height:15px;flex:none" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.4 5.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg>
+            Follow on Instagram
+          </a>
+          <a class="ighandle" href="https://www.instagram.com/metrichomesofficial/" target="_blank" rel="noopener">@metrichomesofficial</a>
+        </div>
+        <p class="ignote">Loads from instagram.com when you scroll to it,<br>and sets Instagram's own cookies when it does.</p>
+      </div>
+      <div class="igcard reveal">
+        <iframe src="https://www.instagram.com/metrichomesofficial/embed/" title="Latest posts from @metrichomesofficial on Instagram" loading="lazy" scrolling="no" referrerpolicy="origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- LOCATION -->
 <section class="s loc-sec" id="location">
   <div class="wrap">
@@ -553,7 +598,12 @@ section{position:relative}
   <div class="rera">
     Vasant Prabha Tower, 1st Floor, Office 4A, Near Aswad Hotel, Shivaji Park, Opposite Shiv Sena Bhavan, Dadar West, Mumbai – 400028, Maharashtra, India<br>
     +91 99872 21188 · hello@metrichomes.in<br>
-    <a href="https://maps.app.goo.gl/aCXqYKPQa5G6P6xeA" target="_blank" rel="noopener" style="color:var(--gold-light)">View on Google Maps →</a>
+    <a href="https://maps.app.goo.gl/aCXqYKPQa5G6P6xeA" target="_blank" rel="noopener" style="color:var(--gold-light)">View on Google Maps →</a><br>
+    <span style="display:inline-flex;gap:14px;align-items:center;margin-top:10px">
+      <a href="https://www.instagram.com/metrichomesofficial/" target="_blank" rel="noopener" aria-label="Metric Homes on Instagram" style="color:var(--gold-light)"><svg viewBox="0 0 24 24" fill="currentColor" style="width:17px;height:17px;display:block" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.4 5.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
+      <a href="https://www.facebook.com/metrichomespvtltd/" target="_blank" rel="noopener" aria-label="Metric Homes on Facebook" style="color:var(--gold-light)"><svg viewBox="0 0 24 24" fill="currentColor" style="width:17px;height:17px;display:block" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z"/></svg></a>
+      <a href="https://share.google/GmZnDbL6o6K7igdU9" target="_blank" rel="noopener" style="color:var(--gold-light)">Google Business Profile →</a>
+    </span>
   </div>
   <div class="fb">
     <span>© 2026 Metric Homes Pvt. Ltd. · <a href="/privacy-policy" style="color:var(--gold-light)">Privacy</a> · <a href="/terms" style="color:var(--gold-light)">Terms</a> · <a href="/disclaimer" style="color:var(--gold-light)">Disclaimer</a> · <a href="/careers" style="color:var(--gold-light)">Careers</a> · <a href="/nri" style="color:var(--gold-light)">NRI</a></span>

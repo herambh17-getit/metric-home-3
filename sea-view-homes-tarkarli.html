@@ -64,6 +64,11 @@
       "email": "hello@metrichomes.in",
       "taxID": "27AANCM2087M1ZT",
       "areaServed": ["Mumbai", "Maharashtra", "Sindhudurg"],
+      "sameAs": [
+        "https://www.facebook.com/metrichomespvtltd/",
+        "https://www.instagram.com/metrichomesofficial/",
+        "https://share.google/GmZnDbL6o6K7igdU9"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Vasant Prabha Tower, 1st Floor, Office 4A, Near Aswad Hotel, Shivaji Park, Opposite Shiv Sena Bhavan, Dadar West",
@@ -329,6 +334,18 @@ thead .col-us{color:var(--crimson);background:rgba(124,28,46,.075)}
 .transcript .tx{padding:0 18px 18px;font-size:15px;color:var(--charcoal);display:flex;flex-direction:column;gap:12px}
 .transcript .tx b{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:var(--gold-deep);margin-right:8px}
 
+/* ---------- Instagram feed ---------- */
+.iggrid{display:grid;grid-template-columns:1fr 420px;gap:48px;align-items:start;margin-top:34px}
+.igcard{background:var(--paper);border:1px solid var(--gold-deep);border-radius:2px;overflow:hidden}
+.igcard iframe{display:block;width:100%;border:0;height:515px}
+.ighandle{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:13.5px;letter-spacing:.6px;color:var(--gold-light);margin-top:20px}
+.ighandle svg{width:17px;height:17px;flex:none}
+.ighandle:hover{color:var(--ivory)}
+.iglist{list-style:none;display:grid;gap:11px;margin-top:22px}
+.iglist li{display:flex;gap:11px;font-size:15px;color:rgba(245,240,232,.75)}
+.iglist svg{width:15px;height:15px;color:var(--gold-light);flex:none;margin-top:4px}
+.ignote{font-size:13px;color:rgba(245,240,232,.5);margin-top:18px;max-width:46ch}
+
 /* ---------- [13] pricing + CTA ---------- */
 .pricing{background:var(--ivory)}
 .pgrid{display:grid;grid-template-columns:1fr .82fr;gap:52px;align-items:start;margin-top:34px}
@@ -438,6 +455,9 @@ thead .col-us{color:var(--crimson);background:rgba(124,28,46,.075)}
 /* ---------- responsive ---------- */
 @media(max-width:1000px){
   .hgrid,.pgrid{grid-template-columns:1fr;gap:38px}
+  .iggrid{grid-template-columns:1fr;gap:30px}
+  .igcard{max-width:420px;order:-1}
+  .igcard iframe{height:calc((min(100vw,420px) - 42px) * .667 + 175px)}
   .hmedia img.shot{aspect-ratio:16/10}
   .trust .wrap{grid-template-columns:1fr 1fr}
   .trust div{border-bottom:1px solid var(--rule)}
@@ -717,10 +737,48 @@ thead .col-us{color:var(--crimson);background:rgba(124,28,46,.075)}
   </div>
 </section>
 
+<!-- ============ LIVE PROOF: the Instagram feed ============ -->
+<section class="qs dark" id="instagram">
+  <div class="wrap qgrid">
+    <p class="qnum">Q5</p>
+    <div class="qbody reveal">
+      <h2 class="q-title">Where can you watch the build <i>as it happens</i>?</h2>
+      <p class="a-line">On Instagram. Site footage, floor-plan walkthroughs and buyer stories go up as they're shot — the six most recent are on this page, live from the account.</p>
+
+      <div class="iggrid">
+        <div>
+          <div class="body-copy">
+            <p>A page can say "on schedule". A dated video of the slab going in says it better. We post from the site rather than from a studio, so what you see here is the same thing you'd see if you drove down this weekend — which, as it happens, you can.</p>
+          </div>
+          <a class="ighandle" href="https://www.instagram.com/metrichomesofficial/" target="_blank" rel="noopener" data-ev="instagram_click">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.4 5.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg>
+            @metrichomesofficial
+          </a>
+          <ul class="iglist">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Construction stages, dated as they're shot</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Floor-plan and layout walkthroughs</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Why Malvan and Tarkarli are changing — airport, hotels, road</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Buyers talking about their own handover</li>
+          </ul>
+          <div class="hcta">
+            <a class="btn btn-gold" href="https://www.instagram.com/metrichomesofficial/" target="_blank" rel="noopener" data-ev="instagram_click">Follow on Instagram</a>
+            <a class="btn btn-ghost" href="https://wa.me/919987221188?text=Hi%20Metric%20Homes%2C%20please%20send%20me%20this%20week%27s%20site%20update%20for%20Horizon%20Grande." target="_blank" rel="noopener" data-ev="whatsapp_click">Get updates on WhatsApp</a>
+          </div>
+          <p class="ignote">The panel loads from instagram.com only when you scroll to it, and it sets Instagram's own cookies when it does.</p>
+        </div>
+
+        <div class="igcard">
+          <iframe src="https://www.instagram.com/metrichomesofficial/embed/" title="Latest posts from @metrichomesofficial on Instagram" loading="lazy" scrolling="no" referrerpolicy="origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ [12] THE COMPARISON TABLE ============ -->
 <section class="qs">
   <div class="wrap qgrid">
-    <p class="qnum">Q5</p>
+    <p class="qnum">Q6</p>
     <div class="qbody reveal">
       <h2 class="q-title">How does this compare with the <i>other ways</i> to own on this coast?</h2>
       <p class="a-line">The honest comparison is not against another brochure — it is against an unregistered local project and against buying land to build on yourself.</p>
@@ -755,7 +813,7 @@ thead .col-us{color:var(--crimson);background:rgba(124,28,46,.075)}
 <!-- ============ [13] PRICING + THE ONE ACTION ============ -->
 <section class="qs pricing" id="book">
   <div class="wrap qgrid">
-    <p class="qnum">Q6</p>
+    <p class="qnum">Q7</p>
     <div class="qbody">
       <h2 class="q-title reveal">What does it cost, and <i>what happens next</i>?</h2>
       <p class="a-line reveal">Three layouts, one all-in price each, and a next step that costs nothing: a site visit, seven days a week, where you walk the finished flat and leave with the cost sheet.</p>
@@ -851,7 +909,7 @@ thead .col-us{color:var(--crimson);background:rgba(124,28,46,.075)}
 <!-- ============ [8] THE FAQ BLOCK (marked up as FAQPage in the head) ============ -->
 <section class="qs">
   <div class="wrap qgrid">
-    <p class="qnum">Q7</p>
+    <p class="qnum">Q8</p>
     <div class="qbody reveal">
       <h2 class="q-title">What else do buyers ask — including the questions they think are <i>rude</i>?</h2>
       <p class="a-line">Asked plainly, answered plainly. If yours isn't here, send it on WhatsApp and you'll get the same kind of answer.</p>
